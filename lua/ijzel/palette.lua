@@ -30,12 +30,11 @@ return {
   diff_change = "#1f344b",
   diff_delete = "#3c293a",
   diff_text = "#304865",
-
   -- ANSI order, first normal intensity and then bright.
   ansi = {
-    "#181c22", "#ff9cd4", "#e4f3fc", "#e4f3fc",
+    "#181c22", "#ff9cd4", "#63dcb2", "#e4f3fc",
     "#719eff", "#d194dd", "#3cc9c1", "#cbd6df",
-    "#738696", "#ff9cd4", "#e4f3fc", "#e4f3fc",
-    "#90b7ff", "#e6b5f1", "#57e7d8", "#f0f6fb",
+    "#738696", "#ff9cd4", "#8aebca", "#e4f3fc",
+    "#90b7ff", "#e6b5f1", "#57e7d8", "#e4f3fc",
   },
 }
