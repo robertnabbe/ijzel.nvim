@@ -10,7 +10,7 @@ Add this spec to your plugins.
 
 ```lua
 return {
-  "robertnabbe/ijzel",
+  "robertnabbe/ijzel.nvim",
   lazy = false,
   priority = 1000,
   config = function()
@@ -26,7 +26,7 @@ Save this as `lua/plugins/ijzel.lua`.
 ```lua
 return {
   {
-    "robertnabbe/ijzel",
+    "robertnabbe/ijzel.nvim",
     lazy = false,
     priority = 1000,
   },
@@ -37,7 +37,7 @@ return {
 }
 ```
 
-Run `:Lazy update ijzel` to update the theme, then restart Neovim.
+Run `:Lazy update ijzel.nvim` to update the theme, then restart Neovim.
 
 ### lualine
 
